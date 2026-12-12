@@ -1,18 +1,23 @@
-# Everything Handbook
+# Personal Website: Blog
 
-My blog posts and guides, all in plain Markdown. The blog is shown on [thanapon.me](https://thanapon.me).
+The blog posts for [thanapon.me](https://thanapon.me), written in plain Markdown.
+
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE)
+
+I am a Chemical Engineering student moving into cloud infrastructure and cybersecurity. Posts here are copied to my website once a day. Guides, notes and code live in [Everything Handbook](https://github.com/imthanaponlert121/Everything-Handbook).
 
 | Folder | What is inside |
 |--------|----------------|
 | [blog/](blog/) | Posts and reflections |
-| [guides/](guides/) | How to do something, step by step |
-| [templates/](templates/) | Starting points for each kind |
+| [templates/](templates/) | Starting point for a post |
 | [assets/uploads/](assets/uploads/) | Images |
 
 ## Write something new
 
-1. Copy a file from `templates/` into `blog/` or `guides/`.
-2. Name the file after its slug, for example `guides/my-first-guide.md`.
+You need Git, or a browser with [Pages CMS](https://pagescms.org).
+
+1. Copy `templates/blog.md` into `blog/`.
+2. Name the file after its slug, for example `blog/my-first-post.md`.
 3. Fill in the fields at the top, then write.
 4. Change `status` when it is ready, then commit and push.
 
@@ -28,4 +33,14 @@ My blog posts and guides, all in plain Markdown. The blog is shown on [thanapon.
 | `status` | `Draft`, `Personal note`, `Published` or `removed` |
 | `visual` | Card picture: `server`, `network`, `code` or `dashboard` |
 
-`Draft` keeps a page off the website, but anyone can still read the file here. Private writing does not belong in this repository.
+`Draft` keeps a post off the website, but anyone can still read the file here. Private writing does not belong in this repository.
+
+## Taking a post down
+
+Set `status: removed`. Deleting the file is not enough, because the website keeps its copy so shared links keep working.
+
+## Contributing and license
+
+Found a mistake? See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+The writing is © 2026 Thanapon Lertsintanakorn and licensed under [CC BY 4.0](LICENSE). You may reuse it if you give credit and say what you changed.
